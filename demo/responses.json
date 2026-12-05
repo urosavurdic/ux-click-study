@@ -1,0 +1,1713 @@
+{
+ "demo-01": {
+  "answers": {
+   "task": {
+    "path": "1:100,1:200,1:300,1:400",
+    "result": "gave_up",
+    "duration": 4433,
+    "misclick_rate": 0.0,
+    "clicks": {
+     "1:100": [
+      {
+       "frame_click_x": 1143.7,
+       "frame_click_y": 24.4,
+       "ms_since_start": 855,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:200": [
+      {
+       "frame_click_x": 874.3,
+       "frame_click_y": 210.6,
+       "ms_since_start": 2395,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:300": [
+      {
+       "frame_click_x": 1123.1,
+       "frame_click_y": 709.2,
+       "ms_since_start": 4433,
+       "is_hotspot_click": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "demo-02": {
+  "answers": {
+   "task": {
+    "path": "1:100,1:200,1:300,1:400,1:500",
+    "result": "completed",
+    "duration": 11101,
+    "misclick_rate": 0.2,
+    "clicks": {
+     "1:100": [
+      {
+       "frame_click_x": 1151.0,
+       "frame_click_y": 22.8,
+       "ms_since_start": 2112,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:200": [
+      {
+       "frame_click_x": 864.3,
+       "frame_click_y": 204.5,
+       "ms_since_start": 3557,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:300": [
+      {
+       "frame_click_x": 1132.6,
+       "frame_click_y": 713.5,
+       "ms_since_start": 5648,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:400": [
+      {
+       "frame_click_x": 1146.3,
+       "frame_click_y": 23.3,
+       "ms_since_start": 8077,
+       "is_hotspot_click": false
+      },
+      {
+       "frame_click_x": 34.4,
+       "frame_click_y": 24.5,
+       "ms_since_start": 11101,
+       "is_hotspot_click": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "demo-03": {
+  "answers": {
+   "task": {
+    "path": "1:100,1:200,1:300,1:400,1:500",
+    "result": "completed",
+    "duration": 16603,
+    "misclick_rate": 0.429,
+    "clicks": {
+     "1:100": [
+      {
+       "frame_click_x": 1162.8,
+       "frame_click_y": 28.9,
+       "ms_since_start": 2416,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:200": [
+      {
+       "frame_click_x": 803.0,
+       "frame_click_y": 147.7,
+       "ms_since_start": 5555,
+       "is_hotspot_click": false
+      },
+      {
+       "frame_click_x": 126.5,
+       "frame_click_y": 267.6,
+       "ms_since_start": 7323,
+       "is_hotspot_click": false
+      },
+      {
+       "frame_click_x": 872.4,
+       "frame_click_y": 207.4,
+       "ms_since_start": 10308,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:300": [
+      {
+       "frame_click_x": 1089.9,
+       "frame_click_y": 718.4,
+       "ms_since_start": 12580,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:400": [
+      {
+       "frame_click_x": 1157.3,
+       "frame_click_y": 15.5,
+       "ms_since_start": 14512,
+       "is_hotspot_click": false
+      },
+      {
+       "frame_click_x": 359.3,
+       "frame_click_y": 702.5,
+       "ms_since_start": 16603,
+       "is_hotspot_click": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "demo-04": {
+  "answers": {
+   "task": {
+    "path": "1:100,1:200,1:300,1:400,1:500",
+    "result": "completed",
+    "duration": 11093,
+    "misclick_rate": 0.0,
+    "clicks": {
+     "1:100": [
+      {
+       "frame_click_x": 1148.4,
+       "frame_click_y": 33.8,
+       "ms_since_start": 3147,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:200": [
+      {
+       "frame_click_x": 856.6,
+       "frame_click_y": 209.9,
+       "ms_since_start": 6561,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:300": [
+      {
+       "frame_click_x": 1135.3,
+       "frame_click_y": 725.2,
+       "ms_since_start": 9057,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:400": [
+      {
+       "frame_click_x": 55.9,
+       "frame_click_y": 27.7,
+       "ms_since_start": 11093,
+       "is_hotspot_click": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "demo-05": {
+  "answers": {
+   "task": {
+    "path": "1:100,1:200,1:300,1:400,1:500",
+    "result": "completed",
+    "duration": 12982,
+    "misclick_rate": 0.333,
+    "clicks": {
+     "1:100": [
+      {
+       "frame_click_x": 42.2,
+       "frame_click_y": 114.2,
+       "ms_since_start": 1602,
+       "is_hotspot_click": false
+      },
+      {
+       "frame_click_x": 1164.4,
+       "frame_click_y": 18.7,
+       "ms_since_start": 2523,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:200": [
+      {
+       "frame_click_x": 867.5,
+       "frame_click_y": 213.9,
+       "ms_since_start": 4689,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:300": [
+      {
+       "frame_click_x": 1102.9,
+       "frame_click_y": 720.3,
+       "ms_since_start": 6544,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:400": [
+      {
+       "frame_click_x": 589.0,
+       "frame_click_y": 488.9,
+       "ms_since_start": 9857,
+       "is_hotspot_click": false
+      },
+      {
+       "frame_click_x": 354.9,
+       "frame_click_y": 702.4,
+       "ms_since_start": 12982,
+       "is_hotspot_click": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "demo-06": {
+  "answers": {
+   "task": {
+    "path": "1:100,1:200,1:300,1:400,1:500",
+    "result": "completed",
+    "duration": 10122,
+    "misclick_rate": 0.0,
+    "clicks": {
+     "1:100": [
+      {
+       "frame_click_x": 1155.4,
+       "frame_click_y": 12.8,
+       "ms_since_start": 2459,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:200": [
+      {
+       "frame_click_x": 885.0,
+       "frame_click_y": 218.1,
+       "ms_since_start": 3409,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:300": [
+      {
+       "frame_click_x": 1097.9,
+       "frame_click_y": 718.7,
+       "ms_since_start": 6774,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:400": [
+      {
+       "frame_click_x": 348.0,
+       "frame_click_y": 699.7,
+       "ms_since_start": 10122,
+       "is_hotspot_click": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "demo-07": {
+  "answers": {
+   "task": {
+    "path": "1:100,1:200,1:300,1:400,1:500",
+    "result": "completed",
+    "duration": 14975,
+    "misclick_rate": 0.429,
+    "clicks": {
+     "1:100": [
+      {
+       "frame_click_x": 1103.9,
+       "frame_click_y": 23.0,
+       "ms_since_start": 3158,
+       "is_hotspot_click": false
+      },
+      {
+       "frame_click_x": 1146.4,
+       "frame_click_y": 24.1,
+       "ms_since_start": 5761,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:200": [
+      {
+       "frame_click_x": 788.0,
+       "frame_click_y": 135.2,
+       "ms_since_start": 8355,
+       "is_hotspot_click": false
+      },
+      {
+       "frame_click_x": 95.1,
+       "frame_click_y": 180.9,
+       "ms_since_start": 10369,
+       "is_hotspot_click": false
+      },
+      {
+       "frame_click_x": 886.9,
+       "frame_click_y": 201.9,
+       "ms_since_start": 11665,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:300": [
+      {
+       "frame_click_x": 1059.2,
+       "frame_click_y": 725.9,
+       "ms_since_start": 13417,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:400": [
+      {
+       "frame_click_x": 390.5,
+       "frame_click_y": 700.2,
+       "ms_since_start": 14975,
+       "is_hotspot_click": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "demo-08": {
+  "answers": {
+   "task": {
+    "path": "1:100,1:200,1:300,1:400",
+    "result": "gave_up",
+    "duration": 12577,
+    "misclick_rate": 0.4,
+    "clicks": {
+     "1:100": [
+      {
+       "frame_click_x": 1151.9,
+       "frame_click_y": 23.8,
+       "ms_since_start": 3271,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:200": [
+      {
+       "frame_click_x": 116.2,
+       "frame_click_y": 78.0,
+       "ms_since_start": 6528,
+       "is_hotspot_click": false
+      },
+      {
+       "frame_click_x": 878.2,
+       "frame_click_y": 212.1,
+       "ms_since_start": 9206,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:300": [
+      {
+       "frame_click_x": 1069.1,
+       "frame_click_y": 727.6,
+       "ms_since_start": 10601,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:400": [
+      {
+       "frame_click_x": 877.5,
+       "frame_click_y": 473.1,
+       "ms_since_start": 12577,
+       "is_hotspot_click": false
+      }
+     ]
+    }
+   }
+  }
+ },
+ "demo-09": {
+  "answers": {
+   "task": {
+    "path": "1:100,1:200,1:300,1:200",
+    "result": "gave_up",
+    "duration": 7456,
+    "misclick_rate": 0.25,
+    "clicks": {
+     "1:100": [
+      {
+       "frame_click_x": 1153.2,
+       "frame_click_y": 29.6,
+       "ms_since_start": 1569,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:200": [
+      {
+       "frame_click_x": 167.3,
+       "frame_click_y": 72.1,
+       "ms_since_start": 3889,
+       "is_hotspot_click": false
+      },
+      {
+       "frame_click_x": 880.1,
+       "frame_click_y": 200.8,
+       "ms_since_start": 5537,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:300": [
+      {
+       "frame_click_x": 976.0,
+       "frame_click_y": 718.0,
+       "ms_since_start": 7456,
+       "is_hotspot_click": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "demo-10": {
+  "answers": {
+   "task": {
+    "path": "1:100,1:200,1:300,1:200",
+    "result": "gave_up",
+    "duration": 6259,
+    "misclick_rate": 0.0,
+    "clicks": {
+     "1:100": [
+      {
+       "frame_click_x": 1143.8,
+       "frame_click_y": 13.5,
+       "ms_since_start": 2931,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:200": [
+      {
+       "frame_click_x": 858.0,
+       "frame_click_y": 205.0,
+       "ms_since_start": 4643,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:300": [
+      {
+       "frame_click_x": 957.8,
+       "frame_click_y": 722.8,
+       "ms_since_start": 6259,
+       "is_hotspot_click": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "demo-11": {
+  "answers": {
+   "task": {
+    "path": "1:100",
+    "result": "gave_up",
+    "duration": 0,
+    "misclick_rate": 0.0,
+    "clicks": {}
+   }
+  }
+ },
+ "demo-12": {
+  "answers": {
+   "task": {
+    "path": "1:100,1:200,1:300,1:400,1:500",
+    "result": "completed",
+    "duration": 6256,
+    "misclick_rate": 0.0,
+    "clicks": {
+     "1:100": [
+      {
+       "frame_click_x": 1149.5,
+       "frame_click_y": 24.5,
+       "ms_since_start": 2366,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:200": [
+      {
+       "frame_click_x": 861.7,
+       "frame_click_y": 199.0,
+       "ms_since_start": 3349,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:300": [
+      {
+       "frame_click_x": 1091.2,
+       "frame_click_y": 730.7,
+       "ms_since_start": 4633,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:400": [
+      {
+       "frame_click_x": 413.4,
+       "frame_click_y": 703.8,
+       "ms_since_start": 6256,
+       "is_hotspot_click": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "demo-13": {
+  "answers": {
+   "task": {
+    "path": "1:100,1:200,1:300,1:400,1:500",
+    "result": "completed",
+    "duration": 14702,
+    "misclick_rate": 0.429,
+    "clicks": {
+     "1:100": [
+      {
+       "frame_click_x": 1083.2,
+       "frame_click_y": 29.2,
+       "ms_since_start": 2105,
+       "is_hotspot_click": false
+      },
+      {
+       "frame_click_x": 1153.3,
+       "frame_click_y": 19.6,
+       "ms_since_start": 3177,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:200": [
+      {
+       "frame_click_x": 794.5,
+       "frame_click_y": 144.0,
+       "ms_since_start": 3931,
+       "is_hotspot_click": false
+      },
+      {
+       "frame_click_x": 196.6,
+       "frame_click_y": 75.8,
+       "ms_since_start": 5848,
+       "is_hotspot_click": false
+      },
+      {
+       "frame_click_x": 869.3,
+       "frame_click_y": 210.5,
+       "ms_since_start": 8928,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:300": [
+      {
+       "frame_click_x": 1098.0,
+       "frame_click_y": 718.6,
+       "ms_since_start": 11515,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:400": [
+      {
+       "frame_click_x": 356.1,
+       "frame_click_y": 701.0,
+       "ms_since_start": 14702,
+       "is_hotspot_click": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "demo-14": {
+  "answers": {
+   "task": {
+    "path": "1:100,1:200,1:300,1:400",
+    "result": "gave_up",
+    "duration": 9101,
+    "misclick_rate": 0.25,
+    "clicks": {
+     "1:100": [
+      {
+       "frame_click_x": 1154.3,
+       "frame_click_y": 24.7,
+       "ms_since_start": 1215,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:200": [
+      {
+       "frame_click_x": 132.8,
+       "frame_click_y": 310.2,
+       "ms_since_start": 4362,
+       "is_hotspot_click": false
+      },
+      {
+       "frame_click_x": 863.0,
+       "frame_click_y": 206.4,
+       "ms_since_start": 7188,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:300": [
+      {
+       "frame_click_x": 1106.8,
+       "frame_click_y": 717.2,
+       "ms_since_start": 9101,
+       "is_hotspot_click": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "demo-15": {
+  "answers": {
+   "task": {
+    "path": "1:100,1:200,1:300,1:400,1:500",
+    "result": "completed",
+    "duration": 12115,
+    "misclick_rate": 0.333,
+    "clicks": {
+     "1:100": [
+      {
+       "frame_click_x": 1139.8,
+       "frame_click_y": 22.5,
+       "ms_since_start": 2218,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:200": [
+      {
+       "frame_click_x": 888.3,
+       "frame_click_y": 208.2,
+       "ms_since_start": 4135,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:300": [
+      {
+       "frame_click_x": 1110.0,
+       "frame_click_y": 720.0,
+       "ms_since_start": 5092,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:400": [
+      {
+       "frame_click_x": 1162.9,
+       "frame_click_y": 22.3,
+       "ms_since_start": 7064,
+       "is_hotspot_click": false
+      },
+      {
+       "frame_click_x": 556.1,
+       "frame_click_y": 415.7,
+       "ms_since_start": 10324,
+       "is_hotspot_click": false
+      },
+      {
+       "frame_click_x": 418.5,
+       "frame_click_y": 698.3,
+       "ms_since_start": 12115,
+       "is_hotspot_click": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "demo-16": {
+  "answers": {
+   "task": {
+    "path": "1:100,1:200,1:300,1:400",
+    "result": "gave_up",
+    "duration": 10230,
+    "misclick_rate": 0.4,
+    "clicks": {
+     "1:100": [
+      {
+       "frame_click_x": 1108.4,
+       "frame_click_y": 25.7,
+       "ms_since_start": 1574,
+       "is_hotspot_click": false
+      },
+      {
+       "frame_click_x": 1141.3,
+       "frame_click_y": 24.3,
+       "ms_since_start": 4358,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:200": [
+      {
+       "frame_click_x": 838.4,
+       "frame_click_y": 138.0,
+       "ms_since_start": 5694,
+       "is_hotspot_click": false
+      },
+      {
+       "frame_click_x": 872.6,
+       "frame_click_y": 211.7,
+       "ms_since_start": 8786,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:300": [
+      {
+       "frame_click_x": 1104.0,
+       "frame_click_y": 721.7,
+       "ms_since_start": 10230,
+       "is_hotspot_click": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "demo-17": {
+  "answers": {
+   "task": {
+    "path": "1:100",
+    "result": "gave_up",
+    "duration": 0,
+    "misclick_rate": 0.0,
+    "clicks": {}
+   }
+  }
+ },
+ "demo-18": {
+  "answers": {
+   "task": {
+    "path": "1:100,1:200,1:300,1:400,1:500",
+    "result": "completed",
+    "duration": 17067,
+    "misclick_rate": 0.429,
+    "clicks": {
+     "1:100": [
+      {
+       "frame_click_x": 1139.1,
+       "frame_click_y": 21.6,
+       "ms_since_start": 2761,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:200": [
+      {
+       "frame_click_x": 825.5,
+       "frame_click_y": 158.4,
+       "ms_since_start": 4879,
+       "is_hotspot_click": false
+      },
+      {
+       "frame_click_x": 69.1,
+       "frame_click_y": 231.2,
+       "ms_since_start": 7017,
+       "is_hotspot_click": false
+      },
+      {
+       "frame_click_x": 871.4,
+       "frame_click_y": 203.6,
+       "ms_since_start": 8379,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:300": [
+      {
+       "frame_click_x": 1133.2,
+       "frame_click_y": 716.2,
+       "ms_since_start": 11040,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:400": [
+      {
+       "frame_click_x": 1149.2,
+       "frame_click_y": 21.5,
+       "ms_since_start": 13648,
+       "is_hotspot_click": false
+      },
+      {
+       "frame_click_x": 70.0,
+       "frame_click_y": 22.8,
+       "ms_since_start": 17067,
+       "is_hotspot_click": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "demo-19": {
+  "answers": {
+   "task": {
+    "path": "1:100,1:200",
+    "result": "gave_up",
+    "duration": 1622,
+    "misclick_rate": 0.0,
+    "clicks": {
+     "1:100": [
+      {
+       "frame_click_x": 1151.1,
+       "frame_click_y": 26.5,
+       "ms_since_start": 1622,
+       "is_hotspot_click": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "demo-20": {
+  "answers": {
+   "task": {
+    "path": "1:100,1:200,1:300,1:400,1:500",
+    "result": "completed",
+    "duration": 13146,
+    "misclick_rate": 0.333,
+    "clicks": {
+     "1:100": [
+      {
+       "frame_click_x": 1153.8,
+       "frame_click_y": 32.6,
+       "ms_since_start": 2713,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:200": [
+      {
+       "frame_click_x": 202.4,
+       "frame_click_y": 74.6,
+       "ms_since_start": 4351,
+       "is_hotspot_click": false
+      },
+      {
+       "frame_click_x": 865.4,
+       "frame_click_y": 215.5,
+       "ms_since_start": 5204,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:300": [
+      {
+       "frame_click_x": 1132.9,
+       "frame_click_y": 722.7,
+       "ms_since_start": 7921,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:400": [
+      {
+       "frame_click_x": 731.3,
+       "frame_click_y": 320.0,
+       "ms_since_start": 11179,
+       "is_hotspot_click": false
+      },
+      {
+       "frame_click_x": 364.6,
+       "frame_click_y": 697.7,
+       "ms_since_start": 13146,
+       "is_hotspot_click": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "demo-21": {
+  "answers": {
+   "task": {
+    "path": "1:100,1:200,1:300,1:400",
+    "result": "gave_up",
+    "duration": 6819,
+    "misclick_rate": 0.0,
+    "clicks": {
+     "1:100": [
+      {
+       "frame_click_x": 1145.8,
+       "frame_click_y": 17.7,
+       "ms_since_start": 3038,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:200": [
+      {
+       "frame_click_x": 874.6,
+       "frame_click_y": 208.7,
+       "ms_since_start": 5838,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:300": [
+      {
+       "frame_click_x": 1101.0,
+       "frame_click_y": 724.8,
+       "ms_since_start": 6819,
+       "is_hotspot_click": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "demo-22": {
+  "answers": {
+   "task": {
+    "path": "1:100,1:200,1:300,1:400",
+    "result": "gave_up",
+    "duration": 8490,
+    "misclick_rate": 0.25,
+    "clicks": {
+     "1:100": [
+      {
+       "frame_click_x": 1139.0,
+       "frame_click_y": 28.2,
+       "ms_since_start": 2263,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:200": [
+      {
+       "frame_click_x": 180.4,
+       "frame_click_y": 68.6,
+       "ms_since_start": 4938,
+       "is_hotspot_click": false
+      },
+      {
+       "frame_click_x": 861.1,
+       "frame_click_y": 203.7,
+       "ms_since_start": 6729,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:300": [
+      {
+       "frame_click_x": 1086.2,
+       "frame_click_y": 724.7,
+       "ms_since_start": 8490,
+       "is_hotspot_click": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "demo-23": {
+  "answers": {
+   "task": {
+    "path": "1:100,1:200,1:300,1:400",
+    "result": "gave_up",
+    "duration": 9458,
+    "misclick_rate": 0.4,
+    "clicks": {
+     "1:100": [
+      {
+       "frame_click_x": 1148.0,
+       "frame_click_y": 25.6,
+       "ms_since_start": 1877,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:200": [
+      {
+       "frame_click_x": 802.0,
+       "frame_click_y": 156.2,
+       "ms_since_start": 3515,
+       "is_hotspot_click": false
+      },
+      {
+       "frame_click_x": 83.9,
+       "frame_click_y": 69.9,
+       "ms_since_start": 4962,
+       "is_hotspot_click": false
+      },
+      {
+       "frame_click_x": 858.5,
+       "frame_click_y": 202.2,
+       "ms_since_start": 6440,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:300": [
+      {
+       "frame_click_x": 1118.7,
+       "frame_click_y": 711.4,
+       "ms_since_start": 9458,
+       "is_hotspot_click": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "demo-24": {
+  "answers": {
+   "task": {
+    "path": "1:100,1:200",
+    "result": "gave_up",
+    "duration": 5412,
+    "misclick_rate": 0.667,
+    "clicks": {
+     "1:100": [
+      {
+       "frame_click_x": 1106.1,
+       "frame_click_y": 29.3,
+       "ms_since_start": 1205,
+       "is_hotspot_click": false
+      },
+      {
+       "frame_click_x": 84.8,
+       "frame_click_y": 134.3,
+       "ms_since_start": 3956,
+       "is_hotspot_click": false
+      },
+      {
+       "frame_click_x": 1149.4,
+       "frame_click_y": 16.8,
+       "ms_since_start": 5412,
+       "is_hotspot_click": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "demo-25": {
+  "answers": {
+   "task": {
+    "path": "1:100,1:200",
+    "result": "gave_up",
+    "duration": 3631,
+    "misclick_rate": 0.5,
+    "clicks": {
+     "1:100": [
+      {
+       "frame_click_x": 1145.2,
+       "frame_click_y": 23.6,
+       "ms_since_start": 2484,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:200": [
+      {
+       "frame_click_x": 143.0,
+       "frame_click_y": 224.8,
+       "ms_since_start": 3631,
+       "is_hotspot_click": false
+      }
+     ]
+    }
+   }
+  }
+ },
+ "demo-26": {
+  "answers": {
+   "task": {
+    "path": "1:100,1:200,1:300,1:400",
+    "result": "gave_up",
+    "duration": 6874,
+    "misclick_rate": 0.4,
+    "clicks": {
+     "1:100": [
+      {
+       "frame_click_x": 1141.3,
+       "frame_click_y": 24.4,
+       "ms_since_start": 1083,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:200": [
+      {
+       "frame_click_x": 871.8,
+       "frame_click_y": 209.1,
+       "ms_since_start": 2432,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:300": [
+      {
+       "frame_click_x": 1095.3,
+       "frame_click_y": 712.2,
+       "ms_since_start": 4923,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:400": [
+      {
+       "frame_click_x": 1150.6,
+       "frame_click_y": 16.3,
+       "ms_since_start": 5660,
+       "is_hotspot_click": false
+      },
+      {
+       "frame_click_x": 765.2,
+       "frame_click_y": 364.1,
+       "ms_since_start": 6874,
+       "is_hotspot_click": false
+      }
+     ]
+    }
+   }
+  }
+ },
+ "demo-27": {
+  "answers": {
+   "task": {
+    "path": "1:100,1:200,1:300,1:400",
+    "result": "gave_up",
+    "duration": 9649,
+    "misclick_rate": 0.25,
+    "clicks": {
+     "1:100": [
+      {
+       "frame_click_x": 1152.5,
+       "frame_click_y": 19.8,
+       "ms_since_start": 2017,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:200": [
+      {
+       "frame_click_x": 139.4,
+       "frame_click_y": 68.7,
+       "ms_since_start": 5004,
+       "is_hotspot_click": false
+      },
+      {
+       "frame_click_x": 882.1,
+       "frame_click_y": 211.3,
+       "ms_since_start": 8351,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:300": [
+      {
+       "frame_click_x": 1129.5,
+       "frame_click_y": 718.8,
+       "ms_since_start": 9649,
+       "is_hotspot_click": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "demo-28": {
+  "answers": {
+   "task": {
+    "path": "1:100,1:200,1:300,1:400,1:500",
+    "result": "completed",
+    "duration": 12690,
+    "misclick_rate": 0.2,
+    "clicks": {
+     "1:100": [
+      {
+       "frame_click_x": 1161.2,
+       "frame_click_y": 34.2,
+       "ms_since_start": 1257,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:200": [
+      {
+       "frame_click_x": 64.4,
+       "frame_click_y": 199.0,
+       "ms_since_start": 4623,
+       "is_hotspot_click": false
+      },
+      {
+       "frame_click_x": 881.9,
+       "frame_click_y": 205.7,
+       "ms_since_start": 7987,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:300": [
+      {
+       "frame_click_x": 1124.0,
+       "frame_click_y": 724.7,
+       "ms_since_start": 10802,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:400": [
+      {
+       "frame_click_x": 340.9,
+       "frame_click_y": 694.5,
+       "ms_since_start": 12690,
+       "is_hotspot_click": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "demo-29": {
+  "answers": {
+   "task": {
+    "path": "1:100,1:200,1:300,1:400,1:500",
+    "result": "completed",
+    "duration": 10864,
+    "misclick_rate": 0.2,
+    "clicks": {
+     "1:100": [
+      {
+       "frame_click_x": 146.0,
+       "frame_click_y": 162.2,
+       "ms_since_start": 3216,
+       "is_hotspot_click": false
+      },
+      {
+       "frame_click_x": 1135.6,
+       "frame_click_y": 21.9,
+       "ms_since_start": 4051,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:200": [
+      {
+       "frame_click_x": 868.5,
+       "frame_click_y": 213.0,
+       "ms_since_start": 6672,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:300": [
+      {
+       "frame_click_x": 1134.5,
+       "frame_click_y": 722.5,
+       "ms_since_start": 7794,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:400": [
+      {
+       "frame_click_x": 373.6,
+       "frame_click_y": 707.7,
+       "ms_since_start": 10864,
+       "is_hotspot_click": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "demo-30": {
+  "answers": {
+   "task": {
+    "path": "1:100,1:200,1:300,1:400,1:500",
+    "result": "completed",
+    "duration": 14364,
+    "misclick_rate": 0.333,
+    "clicks": {
+     "1:100": [
+      {
+       "frame_click_x": 1149.8,
+       "frame_click_y": 33.4,
+       "ms_since_start": 1263,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:200": [
+      {
+       "frame_click_x": 165.9,
+       "frame_click_y": 86.1,
+       "ms_since_start": 4036,
+       "is_hotspot_click": false
+      },
+      {
+       "frame_click_x": 874.0,
+       "frame_click_y": 206.3,
+       "ms_since_start": 7271,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:300": [
+      {
+       "frame_click_x": 1132.0,
+       "frame_click_y": 724.0,
+       "ms_since_start": 10017,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:400": [
+      {
+       "frame_click_x": 697.8,
+       "frame_click_y": 502.8,
+       "ms_since_start": 13050,
+       "is_hotspot_click": false
+      },
+      {
+       "frame_click_x": 346.0,
+       "frame_click_y": 704.1,
+       "ms_since_start": 14364,
+       "is_hotspot_click": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "demo-31": {
+  "answers": {
+   "task": {
+    "path": "1:100,1:200,1:300,1:400",
+    "result": "gave_up",
+    "duration": 8591,
+    "misclick_rate": 0.25,
+    "clicks": {
+     "1:100": [
+      {
+       "frame_click_x": 1147.8,
+       "frame_click_y": 29.9,
+       "ms_since_start": 2245,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:200": [
+      {
+       "frame_click_x": 193.0,
+       "frame_click_y": 346.8,
+       "ms_since_start": 4363,
+       "is_hotspot_click": false
+      },
+      {
+       "frame_click_x": 888.4,
+       "frame_click_y": 209.3,
+       "ms_since_start": 6431,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:300": [
+      {
+       "frame_click_x": 1108.0,
+       "frame_click_y": 723.6,
+       "ms_since_start": 8591,
+       "is_hotspot_click": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "demo-32": {
+  "answers": {
+   "task": {
+    "path": "1:100",
+    "result": "gave_up",
+    "duration": 2795,
+    "misclick_rate": 1.0,
+    "clicks": {
+     "1:100": [
+      {
+       "frame_click_x": 141.1,
+       "frame_click_y": 492.2,
+       "ms_since_start": 2795,
+       "is_hotspot_click": false
+      }
+     ]
+    }
+   }
+  }
+ },
+ "demo-33": {
+  "answers": {
+   "task": {
+    "path": "1:100,1:200,1:300,1:400,1:500",
+    "result": "completed",
+    "duration": 8586,
+    "misclick_rate": 0.0,
+    "clicks": {
+     "1:100": [
+      {
+       "frame_click_x": 1149.8,
+       "frame_click_y": 19.3,
+       "ms_since_start": 1798,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:200": [
+      {
+       "frame_click_x": 881.5,
+       "frame_click_y": 209.4,
+       "ms_since_start": 4668,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:300": [
+      {
+       "frame_click_x": 1158.5,
+       "frame_click_y": 718.1,
+       "ms_since_start": 6742,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:400": [
+      {
+       "frame_click_x": 47.1,
+       "frame_click_y": 36.3,
+       "ms_since_start": 8586,
+       "is_hotspot_click": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "demo-34": {
+  "answers": {
+   "task": {
+    "path": "1:100,1:200,1:300,1:400",
+    "result": "gave_up",
+    "duration": 8786,
+    "misclick_rate": 0.25,
+    "clicks": {
+     "1:100": [
+      {
+       "frame_click_x": 1145.4,
+       "frame_click_y": 28.1,
+       "ms_since_start": 2622,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:200": [
+      {
+       "frame_click_x": 112.3,
+       "frame_click_y": 148.8,
+       "ms_since_start": 4815,
+       "is_hotspot_click": false
+      },
+      {
+       "frame_click_x": 866.0,
+       "frame_click_y": 206.6,
+       "ms_since_start": 6445,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:300": [
+      {
+       "frame_click_x": 1136.6,
+       "frame_click_y": 722.0,
+       "ms_since_start": 8786,
+       "is_hotspot_click": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "demo-35": {
+  "answers": {
+   "task": {
+    "path": "1:100,1:200,1:300,1:400",
+    "result": "gave_up",
+    "duration": 13282,
+    "misclick_rate": 0.571,
+    "clicks": {
+     "1:100": [
+      {
+       "frame_click_x": 1067.3,
+       "frame_click_y": 16.3,
+       "ms_since_start": 2787,
+       "is_hotspot_click": false
+      },
+      {
+       "frame_click_x": 794.4,
+       "frame_click_y": 188.9,
+       "ms_since_start": 4838,
+       "is_hotspot_click": false
+      },
+      {
+       "frame_click_x": 1149.3,
+       "frame_click_y": 22.0,
+       "ms_since_start": 7977,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:200": [
+      {
+       "frame_click_x": 775.5,
+       "frame_click_y": 133.2,
+       "ms_since_start": 9224,
+       "is_hotspot_click": false
+      },
+      {
+       "frame_click_x": 226.0,
+       "frame_click_y": 333.8,
+       "ms_since_start": 10720,
+       "is_hotspot_click": false
+      },
+      {
+       "frame_click_x": 887.3,
+       "frame_click_y": 209.7,
+       "ms_since_start": 12488,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:300": [
+      {
+       "frame_click_x": 1097.4,
+       "frame_click_y": 720.7,
+       "ms_since_start": 13282,
+       "is_hotspot_click": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "demo-36": {
+  "answers": {
+   "task": {
+    "path": "1:100,1:200,1:300",
+    "result": "gave_up",
+    "duration": 10430,
+    "misclick_rate": 0.5,
+    "clicks": {
+     "1:100": [
+      {
+       "frame_click_x": 1154.5,
+       "frame_click_y": 16.9,
+       "ms_since_start": 3419,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:200": [
+      {
+       "frame_click_x": 836.7,
+       "frame_click_y": 145.7,
+       "ms_since_start": 5345,
+       "is_hotspot_click": false
+      },
+      {
+       "frame_click_x": 94.8,
+       "frame_click_y": 238.2,
+       "ms_since_start": 7007,
+       "is_hotspot_click": false
+      },
+      {
+       "frame_click_x": 846.6,
+       "frame_click_y": 206.2,
+       "ms_since_start": 10430,
+       "is_hotspot_click": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "demo-37": {
+  "answers": {
+   "task": {
+    "path": "1:100,1:200",
+    "result": "gave_up",
+    "duration": 8335,
+    "misclick_rate": 0.667,
+    "clicks": {
+     "1:100": [
+      {
+       "frame_click_x": 1106.2,
+       "frame_click_y": 13.9,
+       "ms_since_start": 1791,
+       "is_hotspot_click": false
+      },
+      {
+       "frame_click_x": 1153.5,
+       "frame_click_y": 18.1,
+       "ms_since_start": 5061,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:200": [
+      {
+       "frame_click_x": 96.3,
+       "frame_click_y": 252.7,
+       "ms_since_start": 8335,
+       "is_hotspot_click": false
+      }
+     ]
+    }
+   }
+  }
+ },
+ "demo-38": {
+  "answers": {
+   "task": {
+    "path": "1:100",
+    "result": "gave_up",
+    "duration": 0,
+    "misclick_rate": 0.0,
+    "clicks": {}
+   }
+  }
+ },
+ "demo-39": {
+  "answers": {
+   "task": {
+    "path": "1:100,1:200,1:300,1:400,1:500",
+    "result": "completed",
+    "duration": 8430,
+    "misclick_rate": 0.2,
+    "clicks": {
+     "1:100": [
+      {
+       "frame_click_x": 1149.7,
+       "frame_click_y": 11.3,
+       "ms_since_start": 2975,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:200": [
+      {
+       "frame_click_x": 870.5,
+       "frame_click_y": 216.9,
+       "ms_since_start": 4097,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:300": [
+      {
+       "frame_click_x": 1115.2,
+       "frame_click_y": 723.3,
+       "ms_since_start": 4967,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:400": [
+      {
+       "frame_click_x": 776.5,
+       "frame_click_y": 227.8,
+       "ms_since_start": 6880,
+       "is_hotspot_click": false
+      },
+      {
+       "frame_click_x": 378.5,
+       "frame_click_y": 696.7,
+       "ms_since_start": 8430,
+       "is_hotspot_click": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "demo-40": {
+  "answers": {
+   "task": {
+    "path": "1:100,1:200",
+    "result": "gave_up",
+    "duration": 10360,
+    "misclick_rate": 0.75,
+    "clicks": {
+     "1:100": [
+      {
+       "frame_click_x": 1081.0,
+       "frame_click_y": 19.4,
+       "ms_since_start": 3477,
+       "is_hotspot_click": false
+      },
+      {
+       "frame_click_x": 833.7,
+       "frame_click_y": 300.8,
+       "ms_since_start": 6128,
+       "is_hotspot_click": false
+      },
+      {
+       "frame_click_x": 1147.0,
+       "frame_click_y": 18.6,
+       "ms_since_start": 8685,
+       "is_hotspot_click": true
+      }
+     ],
+     "1:200": [
+      {
+       "frame_click_x": 754.1,
+       "frame_click_y": 140.9,
+       "ms_since_start": 10360,
+       "is_hotspot_click": false
+      }
+     ]
+    }
+   }
+  }
+ }
+}

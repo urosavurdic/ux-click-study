@@ -1,0 +1,388 @@
+{
+  "screens": {
+    "1:100": {
+      "name": "Main window",
+      "image": "screens/1-100_main_window.png",
+      "areas": [
+        [
+          "gear icon",
+          [
+            1134,
+            8,
+            1166,
+            40
+          ]
+        ],
+        [
+          "other top-bar icons",
+          [
+            1040,
+            8,
+            1125,
+            40
+          ]
+        ],
+        [
+          "app title",
+          [
+            12,
+            8,
+            100,
+            40
+          ]
+        ],
+        [
+          "top bar",
+          [
+            0,
+            0,
+            1200,
+            48
+          ]
+        ],
+        [
+          "note list",
+          [
+            0,
+            48,
+            260,
+            760
+          ]
+        ],
+        [
+          "editor",
+          [
+            260,
+            48,
+            1200,
+            760
+          ]
+        ]
+      ]
+    },
+    "1:200": {
+      "name": "Settings",
+      "image": "screens/1-200_settings.png",
+      "areas": [
+        [
+          "gear icon",
+          [
+            1134,
+            8,
+            1166,
+            40
+          ]
+        ],
+        [
+          "other top-bar icons",
+          [
+            1040,
+            8,
+            1125,
+            40
+          ]
+        ],
+        [
+          "app title",
+          [
+            12,
+            8,
+            100,
+            40
+          ]
+        ],
+        [
+          "top bar",
+          [
+            0,
+            0,
+            1200,
+            48
+          ]
+        ],
+        [
+          "search box",
+          [
+            16,
+            62,
+            244,
+            96
+          ]
+        ],
+        [
+          "settings menu",
+          [
+            0,
+            108,
+            260,
+            360
+          ]
+        ],
+        [
+          "theme dropdown",
+          [
+            700,
+            128,
+            900,
+            160
+          ]
+        ],
+        [
+          "dark mode toggle",
+          [
+            840,
+            196,
+            900,
+            224
+          ]
+        ],
+        [
+          "font size slider",
+          [
+            700,
+            268,
+            900,
+            296
+          ]
+        ]
+      ]
+    },
+    "1:300": {
+      "name": "Changed (unsaved)",
+      "image": "screens/1-300_changed.png",
+      "areas": [
+        [
+          "gear icon",
+          [
+            1134,
+            8,
+            1166,
+            40
+          ]
+        ],
+        [
+          "other top-bar icons",
+          [
+            1040,
+            8,
+            1125,
+            40
+          ]
+        ],
+        [
+          "app title",
+          [
+            12,
+            8,
+            100,
+            40
+          ]
+        ],
+        [
+          "top bar",
+          [
+            0,
+            0,
+            1200,
+            48
+          ]
+        ],
+        [
+          "search box",
+          [
+            16,
+            62,
+            244,
+            96
+          ]
+        ],
+        [
+          "settings menu",
+          [
+            0,
+            108,
+            260,
+            360
+          ]
+        ],
+        [
+          "theme dropdown",
+          [
+            700,
+            128,
+            900,
+            160
+          ]
+        ],
+        [
+          "dark mode toggle",
+          [
+            840,
+            196,
+            900,
+            224
+          ]
+        ],
+        [
+          "font size slider",
+          [
+            700,
+            268,
+            900,
+            296
+          ]
+        ],
+        [
+          "discard button",
+          [
+            920,
+            700,
+            1030,
+            740
+          ]
+        ],
+        [
+          "save button",
+          [
+            1040,
+            700,
+            1170,
+            740
+          ]
+        ]
+      ]
+    },
+    "1:400": {
+      "name": "Saved",
+      "image": "screens/1-400_saved.png",
+      "areas": [
+        [
+          "gear icon",
+          [
+            1134,
+            8,
+            1166,
+            40
+          ]
+        ],
+        [
+          "other top-bar icons",
+          [
+            1040,
+            8,
+            1125,
+            40
+          ]
+        ],
+        [
+          "app title",
+          [
+            12,
+            8,
+            100,
+            40
+          ]
+        ],
+        [
+          "top bar",
+          [
+            0,
+            0,
+            1200,
+            48
+          ]
+        ],
+        [
+          "search box",
+          [
+            16,
+            62,
+            244,
+            96
+          ]
+        ],
+        [
+          "settings menu",
+          [
+            0,
+            108,
+            260,
+            360
+          ]
+        ],
+        [
+          "theme dropdown",
+          [
+            700,
+            128,
+            900,
+            160
+          ]
+        ],
+        [
+          "dark mode toggle",
+          [
+            840,
+            196,
+            900,
+            224
+          ]
+        ],
+        [
+          "font size slider",
+          [
+            700,
+            268,
+            900,
+            296
+          ]
+        ],
+        [
+          "back to notes link",
+          [
+            290,
+            690,
+            460,
+            716
+          ]
+        ]
+      ]
+    },
+    "1:500": {
+      "name": "Notes in dark mode",
+      "image": "screens/1-500_notes_in_dark_mode.png"
+    }
+  },
+  "order": [
+    "1:100",
+    "1:200",
+    "1:300",
+    "1:400",
+    "1:500"
+  ],
+  "funnel": [
+    {
+      "label": "opened settings",
+      "screen": "1:200"
+    },
+    {
+      "label": "turned on dark mode",
+      "screen": "1:300"
+    },
+    {
+      "label": "saved",
+      "screen": "1:400"
+    },
+    {
+      "label": "back in notes after saving",
+      "screen": "1:500",
+      "after": "1:400"
+    }
+  ],
+  "saliency_screens": [
+    "1:100",
+    "1:200",
+    "1:400"
+  ],
+  "judge_screen": "1:200"
+}

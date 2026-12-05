@@ -1,0 +1,37 @@
+{
+  "_note": "Made-up example answer in the format judge/prompt_template.md asks for. It shows what judge/score.py reads; it is not the output of a real model.",
+  "heuristics": [
+    {"id": 1, "name": "Visibility of system status", "severity": 3,
+     "issues": [{"screen": 4, "element": "Saved page", "problem": "Nothing confirms that the change was saved.", "fix": "Show a short 'Saved' message."}]},
+    {"id": 2, "name": "Match with the real world", "severity": 1, "issues": []},
+    {"id": 3, "name": "User control and freedom", "severity": 3,
+     "issues": [{"screen": 4, "element": "Back to notes link", "problem": "The way back is a small grey link at the bottom left.", "fix": "Add a clear Done button."}]},
+    {"id": 4, "name": "Consistency and standards", "severity": 2,
+     "issues": [{"screen": 3, "element": "Save bar", "problem": "Changes used to apply at once; now they need Save.", "fix": "Apply at once, or keep the bar visible until saved."}]},
+    {"id": 5, "name": "Error prevention", "severity": 2, "issues": []},
+    {"id": 6, "name": "Recognition rather than recall", "severity": 2, "issues": []},
+    {"id": 7, "name": "Flexibility and efficiency of use", "severity": 1, "issues": []},
+    {"id": 8, "name": "Aesthetic and minimalist design", "severity": 2,
+     "issues": [{"screen": 2, "element": "Theme dropdown", "problem": "It looks like the place to turn on dark mode.", "fix": "Put 'Dark' in the theme options too."}]},
+    {"id": 9, "name": "Help users recognise, diagnose and recover from errors", "severity": 1, "issues": []},
+    {"id": 10, "name": "Help and documentation", "severity": 0, "issues": []}
+  ],
+  "top_problems": [
+    {"rank": 1, "screen": 4, "element": "Back to notes link", "problem": "Hard to find the way back after saving.", "severity": 3, "fix": "Add a clear Done button."},
+    {"rank": 2, "screen": 4, "element": "Saved page", "problem": "No confirmation after saving.", "severity": 3, "fix": "Show a short 'Saved' message."},
+    {"rank": 3, "screen": 2, "element": "Theme dropdown", "problem": "Draws clicks away from the dark mode toggle.", "severity": 2, "fix": "Offer 'Dark' in the theme options."}
+  ],
+  "predicted_clicks": [
+    {"x": 870, "y": 210, "element": "Dark mode toggle", "why": "The target."},
+    {"x": 800, "y": 144, "element": "Theme dropdown", "why": "Looks like where dark mode lives."},
+    {"x": 130, "y": 160, "element": "Appearance in the menu", "why": "People confirm they are on the right page."},
+    {"x": 130, "y": 79, "element": "Search settings", "why": "Some people search instead of browsing."},
+    {"x": 782, "y": 282, "element": "Font size slider", "why": "A visible control near the target."}
+  ],
+  "predicted_outcomes": {
+    "opened settings": 90,
+    "turned on dark mode": 80,
+    "saved": 70,
+    "back in notes after saving": 60
+  }
+}
